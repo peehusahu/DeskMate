@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeskMate - Student Essentials</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-book-open"></i>
+                DeskMate
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- SHOP HEADER -->
+
+    <section class="shop-header">
+
+        <h1>Our Products</h1>
+
+        <p>
+            Browse student essentials designed to make campus life easier.
+        </p>
+
+    </section>
+
+    <!-- SEARCH -->
+
+    <section class="search-section">
+
+        <input
+        type="text"
+        id="search-input"
+        placeholder="Search products...">
+
+    </section>
+
+    <!-- FILTERS -->
+
+    <section class="filter-section">
+
+        <button id="all-btn">All</button>
+        <button id="study-btn">Study Essentials</button>
+        <button id="tech-btn">Tech Essentials</button>
+        <button id="campus-btn">Campus Essentials</button>
+
+    </section>
+
+    <!-- PRODUCTS -->
+
+    <section class="shop-products">
+
+        <div class="product-container">
+
+            <div class="product-card"
+            data-category="study">
+            <img src="images/products/notebook.jpeg" alt="Notebook">
+                <h3>Classmate Notebook</h3>
+                <p>₹149</p>
+                <button class="add-cart-btn"
+                data-name="Classmate Notebook">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="study">
+            <img src="images/products/practicalFile.jpeg" alt="Practical File">
+                <h3>Classmate Practical File</h3>
+                <p>₹199</p>
+                <button class="add-cart-btn"
+                data-name="Classmate Practical File">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="study">
+            <img src="images/products/stickynotes.jpeg" alt="Sticky Notes">
+                <h3>Post-it Sticky Notes</h3>
+                <p>₹99</p>
+                <button class="add-cart-btn"
+                data-name="Post-it Sticky Notes">Add To Cart</button>
+        </div>
+
+            <div class="product-card"
+            data-category="study">
+            <img src="images/products/Highlighter.jpeg" alt="Highlighter">
+                <h3>Faber-Castell Highlighter</h3>
+                <p>₹249</p>
+                <button
+                class="add-cart-btn"
+                data-name="Faber-Castell Highlighter">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="tech">
+            <img src="images/products/calculator.jpeg" alt="Calculator">
+                <h3>Casio Calculator</h3>
+                <p>₹899</p>
+                <button class="add-cart-btn"
+                data-name="Casio Calculator">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="tech">
+            <img src="images/products/mouse.jpeg" alt="Mouse">
+                <h3>Logitech Mouse</h3>
+                <p>₹599</p>
+                <button class="add-cart-btn"
+                data-name="Logitech Mouse">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="tech">
+            <img src="images/products/pendrive.jpeg" alt="Pendrive">
+                <h3>SanDisk Pendrive</h3>
+                <p>₹499</p>
+                <button class="add-cart-btn"
+                data-name="SanDisk Pendrive">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="tech">
+            <img src="images/products/LaptopStand.jpeg" alt="Laptop Stand">
+                <h3>Portronics Laptop Stand</h3>
+                <p>₹799</p>
+                <button class="add-cart-btn"
+                data-name="Portronics Laptop Stand">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="campus">
+            <img src="images/products/backpack.jpeg" alt="Backpack">
+                <h3>Wildcraft Backpack</h3>
+                <p>₹999</p>
+                <button class="add-cart-btn"
+                data-name="Wildcraft Backpack">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="campus">
+            <img src="images/products/bottle.jpeg" alt="WaterBottle">
+                <h3>Milton Water Bottle</h3>
+                <p>₹299</p>
+                <button class="add-cart-btn"
+                data-name="Milton Water Bottle">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="campus">
+            <img src="images/products/deskOrganiser.jpeg" alt="Desk Organizer">
+                <h3>Desk Organizer</h3>
+                <p>₹399</p>
+                <button class="add-cart-btn"
+                data-name="Desk Organizer">Add To Cart</button>
+            </div>
+
+            <div class="product-card"
+            data-category="campus">
+            <img src="images/products/LEDlamp.jpeg" alt="LED Study Lamp">
+                <h3>LED Study Lamp</h3>
+                <p>₹699</p>
+                <button>Add To Cart</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>DeskMate</h3>
+
+        <p>
+            Everything a Student Needs,
+            All in One Place.
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-github"></i>
+
+        </div>
+
+        <p>
+            © 2026 DeskMate. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="javaScript/product.js"></script>
+
+</body>
